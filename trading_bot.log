@@ -1,0 +1,14 @@
+2026-05-01 21:16:02,984 - INFO - Order Request: BTCUSDT BUY MARKET 0.001 None
+2026-05-01 21:16:02,984 - INFO - Order Response: {'orderId': 123456, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 'market_price'}
+2026-05-01 21:17:47,293 - INFO - Order Request: BTCUSDT BUY MARKET 0.001 None
+2026-05-01 21:17:47,294 - INFO - Order Response: {'orderId': 123456, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 'market_price'}
+2026-05-01 21:17:58,982 - INFO - Order Request: BTCUSDT BUY MARKET 0.001 None
+2026-05-01 21:17:58,990 - INFO - Order Response: {'orderId': 123456, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 'market_price'}
+2026-05-01 21:18:26,241 - INFO - Order Request: BTCUSDT SELL LIMIT 0.001 60000.0
+2026-05-01 21:18:26,242 - INFO - Order Response: {'orderId': 123456, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 60000.0}
+2026-05-01 21:28:41,158 - INFO - Order Request: BTCUSDT BUY MARKET 0.001 None
+2026-05-01 21:28:41,162 - INFO - Order Response: {'orderId': 123456, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 'market_price'}
+2026-05-01 21:29:01,651 - INFO - Order Request: BTCUSDT SELL LIMIT 0.001 60000.0
+2026-05-01 21:29:01,653 - INFO - Order Response: {'orderId': 123456, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 60000.0}
+2026-05-01 21:43:12,994 - INFO - Order Request: BTCUSDT SELL LIMIT 0.001 60000.0
+2026-05-01 21:43:12,997 - INFO - Order Response: {'orderId': 985317, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 60000.0}
